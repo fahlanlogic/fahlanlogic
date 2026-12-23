@@ -2,6 +2,7 @@
   <img src="https://raw.githubusercontent.com/fahlanlogic/fahlanlogic/main/hud-banner.svg" alt="Fahlanlogic RPG HUD Banner" width="100%" />
 </div>
 <br/>
+
 ```text
 +-----------------------------------------------------------------------------------+
 | [SYSTEM LOG] :: Initializing Player Profile...                                    |
@@ -10,6 +11,7 @@
 | > Main Buff : Strict TypeScript, Race-Condition-Safe APIs & Modular Architecture  |
 +-----------------------------------------------------------------------------------+
 ```
+
 🎒 EQUIPPED TECH INVENTORY
 <table>
   <tr>
@@ -51,7 +53,9 @@
     </td>
   </tr>
 </table>
+
 ---
+
 📜 COMPLETED & CO-OP QUEST LOG
 Status	Quest / Campaign	Party & Role	Tech Loadout
 `[CLEARED]`	Arenaku Booking Engine	Full-Stack Architect (156 CI Tests)	`Next.js` `Laravel` `PostgreSQL` `Supabase`
@@ -60,7 +64,9 @@ Status	Quest / Campaign	Party & Role	Tech Loadout
 `[CO-OP]`	Personalab Web	Core Contributor (Team Repo)	`TypeScript` `React` `Node.js` `Vercel`
 `[CO-OP]`	Omni Data Center Portals	Frontend Engineer	`React` `TypeScript` `REST API` `Android`
 `[GUILD]`	BatamDev Community Hub	Core Team Full-Stack	`Next.js` `NestJS` `WebSockets` `Docker`
+
 ---
+
 📊 PLAYER STATS & CONTRIBUTION RADAR
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=fahlanlogic&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&bg_color=0F172A&title_color=00FF9C&icon_color=38BDF8&text_color=F8FAFC&border_color=00FF9C" />
@@ -70,7 +76,9 @@ Status	Quest / Campaign	Party & Role	Tech Loadout
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=fahlanlogic&theme=tokyonight&background=0F172A&border=00FF9C&stroke=1E293B&ring=00FF9C&fire=00FF9C&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00FF9C&sideLabels=38BDF8&dates=94A3B8" alt="GitHub Streak" />
 </div>
+
 ---
+
 🐍 PIXEL CONTRIBUTION SNAKE (EAT THE COMMITS!)
 <div align="center">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/fahlanlogic/fahlanlogic/output/github-contribution-grid-snake-dark.svg" width="100%" />
