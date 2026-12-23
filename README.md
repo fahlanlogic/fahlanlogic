@@ -1,5 +1,16 @@
-### 🎒 EQUIPPED TECH INVENTORY
-
+<div align="center">
+  <img src="https://raw.githubusercontent.com/fahlanlogic/fahlanlogic/main/hud-banner.svg" alt="Fahlanlogic RPG HUD Banner" width="100%" />
+</div>
+<br/>
+```text
++-----------------------------------------------------------------------------------+
+| [SYSTEM LOG] :: Initializing Player Profile...                                    |
+| > Role      : Full-Stack Software Engineer & Desktop Developer                    |
+| > Playstyle : Co-Op Raider (High External & Team Repository Contributions)        |
+| > Main Buff : Strict TypeScript, Race-Condition-Safe APIs & Modular Architecture  |
++-----------------------------------------------------------------------------------+
+```
+🎒 EQUIPPED TECH INVENTORY
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -40,16 +51,31 @@
     </td>
   </tr>
 </table>
-
 ---
-
-### 📜 COMPLETED & CO-OP QUEST LOG
-
-| Status | Quest / Campaign | Party & Role | Tech Loadout |
-| :--- | :--- | :--- | :--- |
-| `[CLEARED]` | **Arenaku Booking Engine** | Full-Stack Architect (156 CI Tests) | `Next.js` `Laravel` `PostgreSQL` `Supabase` |
-| `[CLEARED]` | **Skildev Ecosystem (3 Apps)** | Full-Stack Dev & Curriculum Lead | `Next.js` `NestJS` `GraphQL` `MongoDB` |
-| `[CO-OP]` | **Captura Desktop** | Desktop App Contributor (Team Repo) | `C#` `.NET` `Windows Desktop` |
-| `[CO-OP]` | **Personalab Web** | Core Contributor (Team Repo) | `TypeScript` `React` `Node.js` `Vercel` |
-| `[CO-OP]` | **Omni Data Center Portals** | Frontend Engineer | `React` `TypeScript` `REST API` `Android` |
-| `[GUILD]` | **BatamDev Community Hub** | Core Team Full-Stack | `Next.js` `NestJS` `WebSockets` `Docker` |
+📜 COMPLETED & CO-OP QUEST LOG
+Status	Quest / Campaign	Party & Role	Tech Loadout
+`[CLEARED]`	Arenaku Booking Engine	Full-Stack Architect (156 CI Tests)	`Next.js` `Laravel` `PostgreSQL` `Supabase`
+`[CLEARED]`	Skildev Ecosystem (3 Apps)	Full-Stack Dev & Curriculum Lead	`Next.js` `NestJS` `GraphQL` `MongoDB`
+`[CO-OP]`	Captura Desktop	Desktop App Contributor (Team Repo)	`C#` `.NET` `Windows Desktop`
+`[CO-OP]`	Personalab Web	Core Contributor (Team Repo)	`TypeScript` `React` `Node.js` `Vercel`
+`[CO-OP]`	Omni Data Center Portals	Frontend Engineer	`React` `TypeScript` `REST API` `Android`
+`[GUILD]`	BatamDev Community Hub	Core Team Full-Stack	`Next.js` `NestJS` `WebSockets` `Docker`
+---
+📊 PLAYER STATS & CONTRIBUTION RADAR
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fahlanlogic&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&bg_color=0F172A&title_color=00FF9C&icon_color=38BDF8&text_color=F8FAFC&border_color=00FF9C" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahlanlogic&layout=compact&langs_count=6&count_private=true&theme=tokyonight&bg_color=0F172A&title_color=00FF9C&text_color=F8FAFC&border_color=00FF9C" />
+</div>
+<br/>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fahlanlogic&theme=tokyonight&background=0F172A&border=00FF9C&stroke=1E293B&ring=00FF9C&fire=00FF9C&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00FF9C&sideLabels=38BDF8&dates=94A3B8" alt="GitHub Streak" />
+</div>
+---
+🐍 PIXEL CONTRIBUTION SNAKE (EAT THE COMMITS!)
+<div align="center">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/fahlanlogic/fahlanlogic/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</div>
+<div align="center">
+  <br/>
+  <a href="https://fahlanlogic.online"><img src="https://img.shields.io/badge/PORTAL-fahlanlogic.online-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=0B0F19" /></a>
+</div>
